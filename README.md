@@ -80,8 +80,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ghazalehniazisabet&show_icons=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghazalehniazisabet&layout=compact" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GhazalehNiazi&show_icons=true&theme=default" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhazalehNiazi&layout=compact" />
 </p>
 
 ---
@@ -90,5 +90,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/ghazalehniazisabet" target="_blank">LinkedIn</a> ·
+  <a href="https://t.me/ghazaleniazi" target="_blank">Telegram</a> ·
   <a href="mailto:GhazaleNiaziSabet02@gmail.com">Email</a>
 </p>
