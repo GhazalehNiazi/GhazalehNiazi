@@ -75,14 +75,6 @@
 ![a11y](https://img.shields.io/badge/Accessibility_a11y-1A73E8?style=flat-square)
 ![i18n](https://img.shields.io/badge/i18n-2E8B57?style=flat-square)
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GhazalehNiazi&show_icons=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhazalehNiazi&layout=compact" />
-</p>
 
 ---
 
