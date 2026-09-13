@@ -14,11 +14,11 @@
 
 ### 🚀 About Me
 
-- 🎨 I turn **Figma designs** into user-friendly, production-ready interfaces
-- 📊 3+ years of experience building **dashboards, panels & interactive web apps**
-- ⚡ Passionate about **performance tuning** (INP, Core Web Vitals, SEO)
-- 🧩 I care about clean, maintainable code and close collaboration with design & product teams
-- 🌱 Always excited to pick up new technologies and take on new challenges
+-  I turn **Figma designs** into user-friendly, production-ready interfaces
+-  3+ years of experience building **dashboards, panels & interactive web apps**
+-  Passionate about **performance tuning** (INP, Core Web Vitals, SEO)
+-  I care about clean, maintainable code and close collaboration with design & product teams
+-  Always excited to pick up new technologies and take on new challenges
 
 ---
 
@@ -26,10 +26,10 @@
 
 **Frameworks & Core**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES2023-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 **State & Data Flow**
@@ -68,28 +68,12 @@
 ![NX Monorepo](https://img.shields.io/badge/NX_Monorepo-143055?style=flat-square&logo=nx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Husky](https://img.shields.io/badge/Husky-000000?style=flat-square)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 
 **Accessibility & i18n**
 
 ![a11y](https://img.shields.io/badge/Accessibility_a11y-1A73E8?style=flat-square)
 ![i18n](https://img.shields.io/badge/i18n-2E8B57?style=flat-square)
-
----
-
-### 💼 Experience Highlights
-
-**Front-End Developer @ Admoon** · Nov 2023 – Apr 2026
-Google Ads agency platform with a client panel connected to the Google Ads API, including fraud/click-fraud detection.
-
-- 📈 Cut **INP from ~320ms to <180ms** and improved load time by **45%** via virtualized rendering (AG Grid + ECharts) and React transitions
-- 🔍 Lifted **Lighthouse performance from 62 to 98+** through SSR & Core Web Vitals optimization
-- 🧪 Built a type-safe API pipeline (Orval + Zod) and unit/integration test coverage (Jest, RTL), cutting integration-related debugging by **20%**
-- 🧱 Migrated complex multi-step forms from Formik/Yup to React Hook Form + Zod for better maintainability
-
-**Front-End Developer @ Noora Azma** · Jun 2023 – Nov 2023
-ERP software company — built UI modules with Next.js & Tailwind CSS using Feature-Sliced Design.
 
 ---
 
