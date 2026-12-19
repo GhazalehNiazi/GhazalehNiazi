@@ -1,16 +1,6 @@
 # Hi 👋, I'm Ghazale Niazi Sabet
 
-**Full-Stack Developer | React, Next.js & Node.js**
-
 I'm a developer with 3+ years of professional experience building scalable web applications, complex dashboards, and production-ready interfaces. My main focus is building maintainable frontend architectures while developing deeper expertise in backend engineering and system design.
-
-### 🚀 About Me
-
-- 3+ years of professional Front-End development experience.
-- Experienced in building complex dashboards, data-driven interfaces, and interactive applications.
-- Focused on performance optimization, scalable architecture, and code quality.
-- Working across the full stack with React, Next.js, Node.js, and NestJS.
-- Interested in backend architecture, database design, and distributed systems.
 
 ### 🛠️ Tech Stack
 
