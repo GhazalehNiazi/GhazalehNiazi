@@ -1,90 +1,68 @@
-<h1 align="center">Hi 👋, I'm Ghazale Niazi Sabet</h1>
-<h3 align="center">Front-End Developer building fast, clean, production-ready interfaces</h3>
+# Hi 👋, I'm Ghazale Niazi Sabet
 
-<p align="center">
-    <a href="https://t.me/ghazaleniazi" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/ghazalehniazisabet" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:GhazaleNiaziSabet02@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+**Full-Stack Developer | React, Next.js & Node.js**
 
----
+I'm a developer with 3+ years of professional experience building scalable web applications, complex dashboards, and production-ready interfaces. My main focus is building maintainable frontend architectures while developing deeper expertise in backend engineering and system design.
 
 ### 🚀 About Me
 
--  I turn **Figma designs** into user-friendly, production-ready interfaces
--  3+ years of experience building **dashboards, panels & interactive web apps**
--  Passionate about **performance tuning** (INP, Core Web Vitals, SEO)
--  I care about clean, maintainable code and close collaboration with design & product teams
--  Always excited to pick up new technologies and take on new challenges
-
----
+- 3+ years of professional Front-End development experience.
+- Experienced in building complex dashboards, data-driven interfaces, and interactive applications.
+- Focused on performance optimization, scalable architecture, and code quality.
+- Working across the full stack with React, Next.js, Node.js, and NestJS.
+- Interested in backend architecture, database design, and distributed systems.
 
 ### 🛠️ Tech Stack
 
-**Frameworks & Core**
+**Languages & Frameworks**
 
-![JavaScript](https://img.shields.io/badge/JavaScript_ES2023-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 
-**State & Data Flow**
+**State Management & Data Fetching**
 
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
 
-**Forms & Validation**
-
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
-![Formik](https://img.shields.io/badge/Formik-2274A5?style=flat-square)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square)
-![Yup](https://img.shields.io/badge/Yup-005571?style=flat-square)
-
-**Testing & Quality**
-
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![React Testing Library](https://img.shields.io/badge/RTL-E33332?style=flat-square&logo=testing-library&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
-![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
-
-**UI / UX & Data Display**
+**UI & Styling**
 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
 ![AG Grid](https://img.shields.io/badge/AG_Grid-1D4ED8?style=flat-square)
-![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=flat-square)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-**Architecture & Tools**
+**Databases & Backend Technologies**
 
-![NX Monorepo](https://img.shields.io/badge/NX_Monorepo-143055?style=flat-square&logo=nx&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+**Testing & Developer Tools**
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Husky](https://img.shields.io/badge/Husky-000000?style=flat-square)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+![NX](https://img.shields.io/badge/NX-143055?style=flat-square&logo=nx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**Accessibility & i18n**
+### 📚 Currently Exploring
 
-![a11y](https://img.shields.io/badge/Accessibility_a11y-1A73E8?style=flat-square)
-![i18n](https://img.shields.io/badge/i18n-2E8B57?style=flat-square)
+- Advanced Backend Architecture & Design Patterns
+- Database Modeling, Query Optimization & Transactions
+- Authentication, Authorization & Application Security
+- Docker, Containerization & Deployment
+- Caching, Redis & Background Job Processing
+- Distributed Systems & System Design
 
+### 📫 Connect with Me
 
----
-
-### 📫 Let's Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/ghazalehniazisabet" target="_blank">LinkedIn</a> ·
-  <a href="https://t.me/ghazaleniazi" target="_blank">Telegram</a> ·
-  <a href="mailto:GhazaleNiaziSabet02@gmail.com">Email</a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ghazalehniazisabet)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/ghazaleniazi)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:GhazaleNiaziSabet02@gmail.com)
